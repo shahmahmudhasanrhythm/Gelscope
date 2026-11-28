@@ -1,12 +1,16 @@
-# 🧬 GelScope
+<p align="center"><img src="docs/card.png" alt="GelScope" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/shahmahmudhasanrhythm/gelscope/actions/workflows/tests.yml"><img src="https://github.com/shahmahmudhasanrhythm/gelscope/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/license-MIT-5eead4" alt="MIT license">
+</p>
 
 **Upload a photo of an agarose gel. GelScope finds the lanes and bands and estimates every fragment's size in base pairs from your DNA ladder.** It can also check whether a cloning experiment worked: "is there a ~1,200 bp band in lane 3?"
 
 I built it after running digests and colony PCRs in my molecular cloning lab and reading band sizes off the ladder by eye.
 
-![Annotated example](docs/example_annotated.png)
-
-*Lane 3 (green) has a band within 10% of the expected 1,200 bp insert. "?" marks bands outside the ladder's range.*
+<p align="center"><img src="docs/demo.gif" alt="GelScope demo" width="640"></p>
 
 ## How it works
 
