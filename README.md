@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/card.png" alt="GelScope" width="100%"></p>
+<p align="center"><img src="docs/card.svg" alt="GelScope" width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/shahmahmudhasanrhythm/gelscope/actions/workflows/tests.yml"><img src="https://github.com/shahmahmudhasanrhythm/gelscope/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
